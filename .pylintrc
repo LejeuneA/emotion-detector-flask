@@ -1,0 +1,14 @@
+[MAIN]
+py-version=3.10
+
+[MESSAGES CONTROL]
+disable=duplicate-code,invalid-name
+
+[BASIC]
+# EmotionDetection is the package name required by the course rubric.
+
+[REPORTS]
+persistent=no
+
+[FORMAT]
+max-line-length=100
